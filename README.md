@@ -12,13 +12,13 @@ Hey there! 👋 I’m a Computer Science student diving deep into Artificial Int
 
 ### 🚀 Featured Projects
 
-**🏠 ArchVision — Hybrid AI Spatial Pipeline**  
+**1.ArchVision — Hybrid AI Spatial Pipeline**  
 An end-to-end **AI/ML pipeline** that transforms 2D architectural blueprints into structured spatial data using **YOLOv8, PaddleOCR, OpenCV, and Generative AI**. Built a UUID-secured **FastAPI backend** with spatial validation and a real-time Wi-Fi deadzone simulator.
 
-**🚨 Emergency Coordination System**  
+**2.Emergency Coordination System**  
 A decentralised emergency-response platform built with **React, Flask, MongoDB, and Blockchain**, featuring immutable incident logging, role-based dashboards, Google Maps integration, coordinate tracking, and secured administrative controls.
 
-**🎮 Shadows of Revenge**  
+**3.Shadows of Revenge**  
 A story-driven 2D action game developed from scratch using **Python & Pygame**, featuring custom tile-based levels, enemy AI, collision handling, and event/data-driven architecture.
 
 ### 🥇 Highlights
