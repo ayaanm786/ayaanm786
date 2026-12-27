@@ -1,44 +1,128 @@
-#  About Me:
-Hey there! 👋 I’m a Computer Science student diving deep into Artificial Intelligence and Machine Learning. I love experimenting with ideas — whether it’s coding games in Python, building smart tools, or figuring out how to make technology more human.<br><br>I’ve worked on projects like Shadows of Revenge, a 2D Pygame adventure; an Emergency Coordination System that streamlines responses and provides essential aid during critical situations; and a platform that helps small shops digitize their inventory.I enjoy using technology to solve real-world problems and bring creative ideas to life. For me, coding isn’t just about syntax — it’s about creativity, logic, and a bit of fun. <br><br>When I’m not coding, you’ll probably find me watching Formula 1, playing or following sports, gaming, or brainstorming my next project idea. Always learning, always curious. 🚀
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Ayaan Malek, Aspiring AI Engineer. A soft 3D wireframe landscape moves slowly in the background.">
+</picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-ayaan-886b2b264/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+  <a href="mailto:ayaanm8670@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email"></a>
+  <a href="https://instagram.com/ayaanm786_"><img src="assets/btn-instagram.svg" height="48" alt="Instagram"></a>
+  <a href="https://discord.com/users/745476643740450817"><img src="assets/btn-discord.svg" height="48" alt="Discord: ayaanm8670"></a>
+</p>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/ayaanm8670) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayaanm786_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mohammed-ayaan-886b2b264/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayaanm8670@gmail.com) 
+<p align="center"><sub>Pick your team colours</sub><br>
+  <a href="https://github.com/ayaanm786"><img src="assets/theme-ferrari-on.svg" height="44" alt="Ferrari colours, showing now"></a>
+  <a href="themes/mercedes.md"><img src="assets/theme-mercedes.svg" height="44" alt="Mercedes colours"></a>
+  <a href="themes/redbull.md"><img src="assets/theme-redbull.svg" height="44" alt="Red Bull colours"></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+<p>I'm a final-year Computer Science student specialising in AI and Machine Learning, and computer vision is where I've done my best work. I like taking an idea all the way: collecting the data, training the model, then building the API and the interface that let someone use it.</p>
 
-## 🏆 Core Achievements & Projects
+<p>So far that has meant teaching a model to read floor plans, writing a blockchain from scratch for emergency reports, and building a 2D game with friends. Right now I'm going deeper into deep learning, with LLMs and AI agents next.</p>
 
-### 🚀 Featured Projects
+<ul>
+  <li><b>Studying:</b> B.Tech in Computer Science (AI/ML) at IAR University, 9.34 CGPA, graduating in 2027</li>
+  <li><b>Looking for:</b> internships and graduate roles in computer vision, AI/ML and Python</li>
+  <li><b>Based in:</b> Gandhinagar, India</li>
+</ul>
 
-**1.ArchVision — Hybrid AI Spatial Pipeline**  
-An end-to-end **AI/ML pipeline** that transforms 2D architectural blueprints into structured spatial data using **YOLOv8, PaddleOCR, OpenCV, and Generative AI**. Built a UUID-secured **FastAPI backend** with spatial validation and a real-time Wi-Fi deadzone simulator.
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/skills-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/skills-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/skills-dark.svg"><img src="assets/line/skills-light.svg" width="100%" alt="Skills"></picture></h3>
 
-**2.Emergency Coordination System**  
-A decentralised emergency-response platform built with **React, Flask, MongoDB, and Blockchain**, featuring immutable incident logging, role-based dashboards, Google Maps integration, coordinate tracking, and secured administrative controls.
+<table align="center">
+  <tr>
+    <th align="left">AI and ML</th>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" alt=""><br><sub>PyTorch</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt=""><br><sub>TensorFlow</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="40" height="40" alt=""><br><sub>Keras</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" height="40" alt=""><br><sub>Scikit-learn</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40" alt=""><br><sub>OpenCV</sub></td>
+  </tr>
+  <tr>
+    <th align="left">Languages and data</th>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt=""><br><sub>Python</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt=""><br><sub>C, C++</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/mysql/3d9bd1" width="40" height="40" alt=""><br><sub>SQL</sub></td>
+    <td align="center" width="96"><img src="https://cdn.simpleicons.org/pandas/e0101f" width="40" height="40" alt=""><br><sub>Pandas</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40" alt=""><br><sub>NumPy</sub></td>
+  </tr>
+  <tr>
+    <th align="left">Building and shipping</th>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt=""><br><sub>FastAPI</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt=""><br><sub>React</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="40" height="40" alt=""><br><sub>Streamlit</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt=""><br><sub>Docker</sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt=""><br><sub>Git</sub></td>
+  </tr>
+</table>
 
-**3.Shadows of Revenge**  
-A story-driven 2D action game developed from scratch using **Python & Pygame**, featuring custom tile-based levels, enemy AI, collision handling, and event/data-driven architecture.
+<p align="center"><b>Also:</b> <code>YOLOv8</code> <code>EasyOCR</code> <code>PaddleOCR</code> <code>Tesseract</code> <code>Flask</code> <code>REST APIs</code> <code>JWT</code> <code>OAuth</code> <code>Tailwind CSS</code> <code>Matplotlib</code> <code>Seaborn</code> <code>Plotly</code></p>
 
-### 🥇 Highlights
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/projects-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/projects-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/projects-dark.svg"><img src="assets/line/projects-light.svg" width="100%" alt="Projects"></picture></h3>
 
-- 🥈 **2nd Rank — 2026 SAP Code Unnati Innovation Marathon 4.0**, among **300 teams**, for ArchVision.
-- 🥇 **1st Rank — Puptank Strategy & Creativity Competition**, demonstrating analytical thinking and creative problem-solving.
-- 🎓 **9.34 CGPA** — B.Tech Computer Science (AI/ML).
+<a href="https://github.com/ayaanm786/Archvision"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 600px) and (max-width: 1180px)" srcset="assets/art-archvision-still.webp" width="290"><source media="(prefers-reduced-motion: reduce)" srcset="assets/art-archvision-still.webp"><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-archvision.webp" width="290"><img align="left" src="assets/art-archvision.webp" width="400" alt="3D model: a scanner passes over a printed floor plan and the rooms rise out of it, each one added to a list"></picture></a>
+<h3>ArchVision</h3>
+<p>Upload a floor plan and get every room back as data, with its label and size. I worked on the YOLOv8 training and OCR in a team of five.</p>
+<p><b>Found 69 of 72 rooms on plans it never trained on.</b></p>
+<p><code>YOLOv8</code> <code>OCR</code> <code>FastAPI</code> <code>React</code></p>
+<p><a href="https://github.com/ayaanm786/Archvision">See the code and demo</a></p>
+<br clear="all">
 
-## 🚀 Current Journey
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/down-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/down-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/to-right-1-dark.svg"><img src="assets/line/to-right-1-light.svg" width="100%" alt=""></picture></p>
 
-Currently exploring the intersection of **Artificial Intelligence, Machine Learning, and software engineering** — with a focus on building intelligent systems rather than just experimenting with models.
+<a href="https://github.com/ayaanm786/EmergencyResponseApp"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 600px) and (max-width: 1180px)" srcset="assets/art-ecs-still.webp" width="290"><source media="(prefers-reduced-motion: reduce)" srcset="assets/art-ecs-still.webp"><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-ecs.webp" width="290"><img align="right" src="assets/art-ecs.webp" width="400" alt="3D model: an ambulance, a police car and a fire truck drive to an emergency in a small city, and the report joins a chain of blocks"></picture></a>
+<h3>Emergency Coordination System</h3>
+<p>Citizens report emergencies, responders act on them, and every report goes into a blockchain that shows any tampering.</p>
+<p><b>28 API endpoints, and a blockchain with no blockchain library.</b></p>
+<p><code>Python</code> <code>Flask</code> <code>React</code> <code>JWT</code></p>
+<p><a href="https://github.com/ayaanm786/EmergencyResponseApp">See the code</a></p>
+<br clear="all">
 
-I'm deepening my knowledge of **Deep Learning, Computer Vision, NLP, Generative AI, and LLM-based systems**, while constantly challenging myself to turn unconventional ideas into working projects.
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/down-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/down-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/to-left-dark.svg"><img src="assets/line/to-left-light.svg" width="100%" alt=""></picture></p>
 
-My goal is simple: **keep learning, keep building, and keep pushing the limits of what I can create.** ⚡
+<a href="https://github.com/ayaanm786/Shadows"><picture><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-shadows.svg" width="290"><img align="left" src="assets/art-shadows.svg" width="400" alt="A hero with a teal scarf runs through a forest under a red sky and jumps over a flying spear"></picture></a>
+<h3>Shadows of Revenge</h3>
+<p>A story-driven 2D action game with spear-throwing enemies, made by a team of four.</p>
+<p><b>We built our own level editor for it too.</b></p>
+<p><code>Python</code> <code>Pygame</code></p>
+<p><a href="https://github.com/ayaanm786/Shadows">See the code</a></p>
+<br clear="all">
 
-###  Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/down-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/down-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/to-right-2-dark.svg"><img src="assets/line/to-right-2-light.svg" width="100%" alt=""></picture></p>
 
----
-[![](https://komarev.com/ghpvc/?username=ayaanm786&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture><source media="(prefers-reduced-motion: reduce) and (min-width: 600px) and (max-width: 1180px)" srcset="assets/art-debrief-still.webp" width="290"><source media="(prefers-reduced-motion: reduce)" srcset="assets/art-debrief-still.webp"><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-debrief.webp" width="290"><img align="right" src="assets/art-debrief.webp" width="400" alt="3D model: a red Formula 1 car gets new tyres in its pit box while a strategy line is drawn on the garage screen"></picture>
+<h3>Up next: F1 race debrief</h3>
+<p>Pick any race and see what each team did, why it worked, and how they could have improved. A tyre model and pit simulator do the maths, and an AI race engineer explains it.</p>
+<p><b>In planning.</b></p>
+<p><code>PyTorch</code> <code>LLM agents</code> <code>FastAPI</code> <code>React</code></p>
+<br clear="all">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/heading-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/heading-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/heading-dark.svg"><img src="assets/line/heading-light.svg" width="100%" alt="Where I'm heading"></picture></h3>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/circuit-dark.svg"><img src="assets/circuit-light.svg" width="100%" alt="My learning roadmap as a racing circuit. Done: Python and ML basics. Now: core deep learning. Next: transformers, LLM engineering, RAG, agents, multi-agent systems and production AI."></picture>
+
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/achievements-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/achievements-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/achievements-dark.svg"><img src="assets/line/achievements-light.svg" width="100%" alt="Achievements"></picture></h3>
+
+<table>
+  <tr>
+    <td align="center" width="400"><h3>2nd of 300 teams</h3>SAP Code Unnati Innovation Marathon 4.0, 2026</td>
+    <td align="center" width="400"><h3>1st place</h3>Puptank Strategy and Creativity Competition</td>
+    <td align="center" width="400"><h3>Certified</h3>Mathematics for Machine Learning and Data Science, Deep&#8203;Learning&#8203;.AI</td>
+  </tr>
+</table>
+
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/fun-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/fun-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/fun-dark.svg"><img src="assets/line/fun-light.svg" width="100%" alt="What I do for fun"></picture></h3>
+
+<table>
+  <tr>
+    <td align="center" width="300"><img src="assets/fun-code.svg" width="100%" alt="A tangled line goes into code brackets and comes out straight"><br><small><b>Solving real problems</b></small><br><sub>with code, ideally</sub></td>
+    <td align="center" width="300"><img src="assets/fun-f1.svg" width="100%" alt="Five red start lights go out and a race car launches"><br><small><b>Formula 1</b></small><br><sub>lights out and away we go</sub></td>
+    <td align="center" width="300"><img src="assets/fun-cricket.svg" width="100%" alt="A cricket bat hits the ball over the boundary"><br><small><b>Cricket</b></small><br><sub>always up for a game</sub></td>
+    <td align="center" width="300"><img src="assets/fun-gaming.svg" width="100%" alt="A game controller with buttons being pressed"><br><small><b>Gaming</b></small><br><sub>playing and making them</sub></td>
+  </tr>
+</table>
+
+<h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/talk-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/talk-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/talk-dark.svg"><img src="assets/line/talk-light.svg" width="100%" alt="Let's talk"></picture></h3>
+
+<p align="center">Hiring, building something with AI, or just want to argue about race strategy? <a href="mailto:ayaanm8670@gmail.com">Email me</a> or <a href="https://www.linkedin.com/in/mohammed-ayaan-886b2b264/">message me on LinkedIn</a>.</p>
