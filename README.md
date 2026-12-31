@@ -31,7 +31,7 @@
 
 <table>
   <tr>
-    <td align="center" width="400"><h3>2nd of 300 teams</h3>SAP Code Unnati Innovation Marathon 4.0, 2026</td>
+    <td align="center" width="400"><h3>2nd nationally</h3>SAP Code Unnati Innovation Marathon 4.0, 2026</td>
     <td align="center" width="400"><h3>1st place</h3>Puptank Strategy and Creativity Competition</td>
     <td align="center" width="400"><h3>Certified</h3>Mathematics for Machine Learning and Data Science, Deep&#8203;Learning&#8203;.AI</td>
   </tr>
