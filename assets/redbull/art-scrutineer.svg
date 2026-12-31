@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="A scanner moves down a page of rules, marks one rule in yellow, and the answer appears with its source"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+.scan{animation:scan 8s ease-in-out infinite}.mark{transform-box:fill-box;transform-origin:left;animation:mark 8s ease-out infinite}
+.q{animation:q 8s ease-out infinite}.link{stroke-dasharray:130;animation:link 8s ease-in-out infinite}.ans{animation:ans 8s ease-out infinite}
+@keyframes q{0%{opacity:0;transform:translateY(8px)}6%,95%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes scan{0%,8%{transform:translateY(0);opacity:0}12%{opacity:1}40%{transform:translateY(250px);opacity:1}45%,100%{transform:translateY(250px);opacity:0}}
+@keyframes mark{0%,30%{transform:scaleX(0)}40%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes link{0%,42%{stroke-dashoffset:130;opacity:1}52%,95%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes ans{0%,50%{opacity:0;transform:translateY(8px)}56%,95%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{opacity:0}}
+</style><defs><radialGradient id="g" cx=".3" cy=".45" r=".8"><stop offset="0" stop-color="#1b2d78"/><stop offset="1" stop-color="#0c1022"/></radialGradient><clipPath id="c"><rect width="640" height="400" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="640" height="400" fill="url(#g)"/>
+<g><rect x="70" y="50" width="244" height="312" rx="6" fill="#8d939d" transform="rotate(3 192 206)"/><rect x="62" y="44" width="244" height="312" rx="6" fill="#c9cdd3" transform="rotate(-1.5 184 200)"/><rect x="58" y="42" width="248" height="314" rx="6" fill="#f4f5f7"/>
+<rect x="78" y="58" width="130" height="9" rx="4" fill="#3a3f47"/><rect x="78" y="84" width="22" height="6" rx="3" fill="#8d939d"/><rect x="78" y="146" width="22" height="6" rx="3" fill="#8d939d"/><rect x="78" y="264" width="22" height="6" rx="3" fill="#8d939d"/><rect x="112" y="84" width="150" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="100" width="168" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="116" width="122" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="146" width="160" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="162" width="172" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="178" width="96" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="264" width="164" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="280" width="150" height="6" rx="3" fill="#c3c7ce"/><rect x="112" y="296" width="110" height="6" rx="3" fill="#c3c7ce"/>
+<rect class="mark" x="70" y="202" width="224" height="46" rx="4" fill="#ffd21f"/>
+<text x="78" y="221" font-size="12" font-weight="700" fill="#16181c">B1.6.3</text><text x="124" y="221" font-size="12" fill="#16181c">A speed limit of 80km/h</text><text x="124" y="238" font-size="12" fill="#16181c">in the Pit Lane</text>
+<g class="scan"><rect x="50" y="70" width="264" height="26" fill="#2f55e0" opacity=".18"/><rect x="50" y="94" width="264" height="4" rx="2" fill="#2f55e0"/></g></g>
+<g class="q"><rect x="352" y="86" width="246" height="58" rx="14" fill="#2f55e0"/><path d="M560 142l26 18-4-24z" fill="#2f55e0"/><text x="372" y="112" font-size="15" font-weight="600" fill="#fff">How fast can a car go</text><text x="372" y="131" font-size="15" font-weight="600" fill="#fff">in the pit lane?</text></g>
+<path class="link" d="M296 225C318 225 326 236 350 236" fill="none" stroke="#ffd21f" stroke-width="4" stroke-linecap="round"/>
+<g class="ans"><rect x="352" y="184" width="246" height="112" rx="14" fill="#07080f" stroke="#ffffff" stroke-opacity=".18"/><text x="372" y="230" font-size="34" font-weight="700" fill="#f4f5f7">80 km/h</text><rect x="372" y="250" width="66" height="26" rx="5" fill="#ffd21f"/><text x="405" y="268" font-size="14" font-weight="700" text-anchor="middle" fill="#16181c">B1.6.3</text><path d="M454 263l6 6 12-13" fill="none" stroke="#4fd08a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="480" y="268" font-size="14" fill="#c3c7ce">checked</text></g>
+</g></svg>

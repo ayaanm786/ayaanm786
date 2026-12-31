@@ -43,6 +43,14 @@
 
 <h3 align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/line/projects-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/line/projects-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/line/projects-dark.svg"><img src="assets/line/projects-light.svg" width="100%" alt="Projects"></picture></h3>
 
+<a href="https://github.com/ayaanm786/scrutineer-rag"><picture><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-scrutineer.svg" width="290"><img align="right" src="assets/art-scrutineer.svg" width="400" alt="A scanner moves down a page of rules, marks one rule in yellow, and the answer appears with its source"></picture></a>
+<h3>Scrutineer</h3>
+<p>Ask a question about the 2026 Formula 1 rules and get a short answer, with the exact rule marked in the PDF.</p>
+<p><b>The right rule is in the top 5 for 98% of 40 test questions.</b></p>
+<p><code>RAG</code> <code>FAISS</code> <code>FastAPI</code> <code>Ollama</code></p>
+<p><a href="https://github.com/ayaanm786/scrutineer-rag">See the code and results</a></p>
+<br clear="all">
+
 <a href="https://github.com/ayaanm786/Archvision"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 600px) and (max-width: 1180px)" srcset="assets/art-archvision-still.webp" width="290"><source media="(prefers-reduced-motion: reduce)" srcset="assets/art-archvision-still.webp"><source media="(min-width: 600px) and (max-width: 1180px)" srcset="assets/art-archvision.webp" width="290"><img align="left" src="assets/art-archvision.webp" width="400" alt="3D model: a scanner passes over a printed floor plan and the rooms rise out of it, each one added to a list"></picture></a>
 <h3>ArchVision</h3>
 <p>Upload a floor plan and get every room back as data, with its label and size. I worked on the YOLOv8 training and OCR in a team of five.</p>
@@ -61,13 +69,8 @@
 
 <br>
 
-<table>
+<table align="center">
   <tr>
-    <td width="600" valign="top"><p align="center"><a href="https://github.com/ayaanm786/Shadows"><img src="assets/art-shadows.svg" width="390" alt="A hero with a teal scarf runs through a forest under a red sky and jumps over a flying spear"></a></p>
-      <h3>Shadows of Revenge</h3>
-      <p>A 2D action game made by a team of four, with our own level editor.</p>
-      <p><code>Python</code> <code>Pygame</code></p>
-      <p><a href="https://github.com/ayaanm786/Shadows">See the code</a></p></td>
     <td width="600" valign="top"><p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/art-debrief-still.webp"><img src="assets/art-debrief.webp" width="245" alt="3D model: a red Formula 1 car gets new tyres in its pit box while a strategy line is drawn on the garage screen"></picture></p>
       <h3>Up next: F1 race debrief</h3>
       <p>Pick a race and see what each team did, why it worked, and how they could have improved.</p>
